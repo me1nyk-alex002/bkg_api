@@ -1,0 +1,101 @@
+version: '3.4'
+
+services:
+  postgres:
+    container_name: ${APP_NAME}_postgres
+    image: postgres:${POSTGRES_VERSION}
+    restart: always
+    networks:
+      - app-net
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    env_file: stack.env
+    healthcheck:
+      test: [ 'CMD-SHELL', 'pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}' ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    profiles:
+      - all
+      - cicd
+      - staging
+
+  rails: &rails
+    container_name: ${APP_NAME}_rails
+    restart: always
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ${APP_NAME}_rails
+    env_file: stack.env
+    environment:
+      RAILS_MASTER_KEY: ${RAILS_MASTER_KEY}
+    volumes:
+      - '.:/var/www/${APP_NAME}'
+    networks:
+      - app-net
+    ports:
+      - "3000:3000"
+    #    entrypoint: ./docker-entrypoint.sh
+    # For using pry
+    stdin_open: true
+    depends_on:
+      - postgres
+      - redis
+    tty: true
+    profiles:
+      - all
+
+  rails_server:
+    <<: *rails
+    image: ${ECR_REGISTRY}/${ECR_REPOSITORY}:${IMAGE_TAG}
+    logging:
+      driver: "awslogs"
+      options:
+        awslogs-region: "${AWS_REGION}"
+        awslogs-group: "${APP_NAME}-${COMPOSE_PROFILES}-rails"
+        awslogs-datetime-format: '\[%b %d, %Y %H:%M:%S\]'
+        tag: "{{.Name}}/{{.ID}}"
+        awslogs-create-group: "true"
+    depends_on: {}
+    profiles:
+      - production
+      - preprod
+      - staging
+
+  jobs: &jobs
+    <<: *rails
+    image: ${APP_NAME}_rails
+    container_name: ${APP_NAME}_jobs
+    restart: always
+    ports: []
+    entrypoint: ./docker-entrypoint-jobs.sh
+    profiles:
+      - all
+
+  jobs_server:
+    <<: *jobs
+    image: ${ECR_REGISTRY}/${ECR_REPOSITORY}:${IMAGE_TAG}
+    logging:
+      driver: "awslogs"
+      options:
+        awslogs-region: "${AWS_REGION}"
+        awslogs-group: "${APP_NAME}-${COMPOSE_PROFILES}-rails"
+        awslogs-datetime-format: '\[%b %d, %Y %H:%M:%S\]'
+        tag: "{{.Name}}/{{.ID}}"
+        awslogs-create-group: "true"
+    depends_on: { }
+    profiles:
+      - production
+      - preprod
+      - staging
+
+# To access data postgres writes within container from host machine
+volumes:
+  postgres_data: {}
+
+networks:
+  app-net:
+    name: app-net

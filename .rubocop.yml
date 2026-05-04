@@ -1,0 +1,177 @@
+plugins:
+  - rubocop-rspec
+  - rubocop-performance
+
+AllCops:
+  NewCops: enable
+  SuggestExtensions: false
+  Exclude:
+    - bin/*
+    - db/schema.rb
+    - data/concerns/readymade/**/*
+    - '**/vendor/**/*'
+    - '**/gems/**/*'
+  TargetRubyVersion: 3.4.8
+
+
+# ====== Metrics ======
+
+Metrics/MethodLength:
+  Max: 50
+  Exclude:
+    - db/migrate/**/*
+    - infrastructure/flywire/*
+
+Metrics/AbcSize:
+  Exclude:
+    - db/migrate/**/*
+    - infrastructure/blueprint_policy_extractor.rb
+
+Metrics/CyclomaticComplexity:
+  Exclude:
+    - infrastructure/blueprint_policy_extractor.rb
+
+Metrics/PerceivedComplexity:
+  Exclude:
+    - infrastructure/blueprint_policy_extractor.rb
+
+Metrics/BlockLength:
+  Exclude:
+    - spec/acceptance/**/*
+    - spec/business/**/*
+    - spec/data/**/*
+    - config/**/*.rb
+    - config/routes.rb
+    - spec/**/*
+    - lib/**/*
+    - data/concerns/**/*
+    - infrastructure/hotel_beds/client.rb
+    - db/**/*
+
+Metrics/ModuleLength:
+  Exclude:
+    - data/concerns/**/*
+
+Metrics/ClassLength:
+  Max: 120
+
+
+# ====== Style ======
+
+Style/HashSyntax:
+  Enabled: false
+
+Style/ClassAndModuleChildren:
+  Enabled: false
+
+Style/Proc:
+  Enabled: false
+
+Style/SymbolProc:
+  Exclude:
+    - app/serializers/**/*
+
+Style/RedundantSelfAssignment:
+  Enabled: false
+
+Style/StringLiterals:
+  Exclude:
+    - db/schema.rb
+    - db/queue_schema.rb
+    - db/cache_schema.rb
+
+Style/IfUnlessModifier:
+  Enabled: false
+
+Style/FileWrite:
+  Enabled: false
+
+Style/Documentation:
+  Enabled: false
+
+Style/SafeNavigationChainLength:
+  Max: 5
+
+Style/EmptyStringInsideInterpolation:
+  Enabled: false
+
+Style/RedundantLineContinuation:
+  Enabled: false
+
+Style/WordArray:
+  Exclude:
+    - db/queue_schema.rb
+    - db/cache_schema.rb
+
+Style/FrozenStringLiteralComment:
+  Exclude:
+    - db/queue_schema.rb
+    - db/cache_schema.rb
+
+
+# ====== Other ======
+
+Layout/LineLength:
+  Max: 140
+  Exclude:
+    - config/initializers/**/*
+    - config/routes.rb
+    - config/routes/*.rb
+    - spec/**/**/*
+
+Naming/MemoizedInstanceVariableName:
+  Enabled: false
+
+Naming/PredicateMethod:
+  Enabled: false
+
+Performance/Count:
+  Enabled: false
+
+Lint/MissingSuper:
+  Enabled: false
+
+# ====== RSpec ======
+
+RSpec/EmptyExampleGroup:
+  Enabled: false
+
+RSpec/HookArgument:
+  Enabled: false
+
+RSpec/ScatteredLet:
+  Enabled: false
+
+RSpec/AnyInstance:
+  Enabled: false
+
+RSpec/IndexedLet:
+  Enabled: false
+
+RSpec/ExampleLength:
+  Max: 25
+
+RSpec/LetSetup:
+  Enabled: false
+
+RSpec/NestedGroups:
+  Enabled: false
+
+RSpec/ContextWording:
+  Exclude:
+    - spec/data/**/*
+    - spec/support/shared_contexts/*
+    - spec/support/shared_contexts/**/*
+
+RSpec/MessageSpies:
+  Enabled: false
+
+RSpec/MultipleExpectations:
+  Enabled: false
+
+RSpec/MultipleMemoizedHelpers:
+  Enabled: false
+
+RSpec/Output:
+  Exclude:
+    - spec/spec_helper.rb
