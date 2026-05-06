@@ -22,7 +22,7 @@ gem 'money', '~> 7.0', '>= 7.0.2'
 gem 'motor-admin', '~> 0.5.0'
 gem 'oj', '~> 3.16', '>= 3.16.14'
 gem 'ostruct', '~> 0.6.3' # oj dependency
-gem 'pagy', '~> 9.4' # Update to v43 when solid cache dashboard will be updated to support it
+gem 'pagy', '~> 43.5' # Update to v43 when solid cache dashboard will be updated to support it
 gem 'passpartu', '~> 1.2', '>= 1.2.2'
 gem 'pg', '~> 1.6', '>= 1.6.3'
 gem 'premailer-rails'
