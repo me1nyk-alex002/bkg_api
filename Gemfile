@@ -49,7 +49,7 @@ group :development do
   gem 'brakeman', '~> 8.0', '>= 8.0.2'
   gem 'bundler-audit', '~> 0.9.3'
   gem 'letter_opener', '~> 1.10'
-  gem 'overcommit', '~> 0.68.0'
+  gem 'overcommit', '~> 0.69.0'
 end
 
 group :development, :test do
