@@ -39,7 +39,6 @@ Suggested attributes:
 - `name:string`
 - `slug:string`
 - `description:text`
-- `sku:string`
 - `price_cents:integer`
 - `currency:string`
 - `stock_quantity:integer`
