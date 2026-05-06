@@ -1,0 +1,45 @@
+{
+  "resource": "v1 Products",
+  "resource_explanation": null,
+  "http_method": "POST",
+  "route": "api/v1/products",
+  "description": "POST product",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "POST",
+      "request_path": "api/v1/products",
+      "request_body": "{\"product\":{\"name\":\"Durable Wooden Table\",\"description\":\"Dicta quia ut dolor.\",\"price_cents\":1550,\"price_currency\":\"USD\",\"active\":true,\"metadata\":{}}}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIzZjMzNjM5Zi1iN2ZjLTRiYTMtYTZjNi0wZDBmMjkxZTllYjAiLCJzdWIiOiIxMiIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ._rJCk0PrNP_WLh4bb8SHLoxtxA_RGtTialywwHh673I",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"product\": {\n    \"id\": 6,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.111Z\",\n    \"description\": \"Dicta quia ut dolor.\",\n    \"metadata\": {},\n    \"name\": \"Durable Wooden Table\",\n    \"price_cents\": 1550,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.111Z\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"178bc1da3e298f205208ebd6966a22f9\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "485f35ea-ac98-42b9-be00-83e074ddd116",
+  "x-runtime": "0.006108",
+  "vary": "Origin",
+  "content-length": "237"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

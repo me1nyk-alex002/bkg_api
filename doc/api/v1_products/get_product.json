@@ -1,0 +1,47 @@
+{
+  "resource": "v1 Products",
+  "resource_explanation": null,
+  "http_method": "GET",
+  "route": "/api/v1/products/:id",
+  "description": "GET product",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "GET",
+      "request_path": "/api/v1/products/4",
+      "request_body": "{}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJhMGFiNDRlOC0zYzM4LTQzYWYtYjQ1ZC0xMjg1NmZmMTMwZDkiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.mxsT0mVF9YA8XrDOzDI4S7o1t0_lF6JMIGlNFef3mG0",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {
+        "{}": null
+      },
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"product\": {\n    \"id\": 4,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.080Z\",\n    \"description\": \"Repudiandae nisi ut eum.\",\n    \"metadata\": {},\n    \"name\": \"Mediocre Paper Watch\",\n    \"price_cents\": 6490,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.080Z\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"084709e65f58d8aef9a531d9fc7749df\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "3a4a78be-75d6-4f72-9bb9-473fdbf0fa25",
+  "x-runtime": "0.004709",
+  "vary": "Origin",
+  "content-length": "241"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

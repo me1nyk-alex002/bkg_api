@@ -1,2 +1,11 @@
 admin: true
 manager: false
+customer: 
+  user:
+    read: true
+    update: true
+  product:
+    read: true
+    create: false
+    update: false
+    destroy: false

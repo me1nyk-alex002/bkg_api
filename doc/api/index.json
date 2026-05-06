@@ -1,6 +1,47 @@
 {
   "resources": [
     {
+      "name": "v1 Products",
+      "explanation": null,
+      "examples": [
+        {
+          "description": "DELETE product",
+          "link": "v1_products/delete_product.json",
+          "groups": "all",
+          "route": "api/v1/products/:id",
+          "method": "delete"
+        },
+        {
+          "description": "GET product",
+          "link": "v1_products/get_product.json",
+          "groups": "all",
+          "route": "/api/v1/products/:id",
+          "method": "get"
+        },
+        {
+          "description": "GET products",
+          "link": "v1_products/get_products.json",
+          "groups": "all",
+          "route": "/api/v1/products",
+          "method": "get"
+        },
+        {
+          "description": "PATCH product",
+          "link": "v1_products/patch_product.json",
+          "groups": "all",
+          "route": "api/v1/products/:id",
+          "method": "patch"
+        },
+        {
+          "description": "POST product",
+          "link": "v1_products/post_product.json",
+          "groups": "all",
+          "route": "api/v1/products",
+          "method": "post"
+        }
+      ]
+    },
+    {
       "name": "v1 Users",
       "explanation": null,
       "examples": [

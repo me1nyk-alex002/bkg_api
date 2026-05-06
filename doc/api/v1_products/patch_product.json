@@ -1,0 +1,45 @@
+{
+  "resource": "v1 Products",
+  "resource_explanation": null,
+  "http_method": "PATCH",
+  "route": "api/v1/products/:id",
+  "description": "PATCH product",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "PATCH",
+      "request_path": "api/v1/products/7",
+      "request_body": "{\"product\":{\"name\":\"Small Rubber Bottle\",\"description\":\"Iste soluta aut aliquam.\",\"price_cents\":3529,\"price_currency\":\"USD\",\"active\":true,\"metadata\":{}}}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIxOTIyNjQ3OS1lMmM1LTQxZjEtYmVjZS1kOTBlYzJiZTczMDYiLCJzdWIiOiIxNSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.XpkX5c8_Ab2AnQiZjnv10S4WYlV36jqHvw4Y0k3xTs8",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"product\": {\n    \"id\": 7,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.138Z\",\n    \"description\": \"Iste soluta aut aliquam.\",\n    \"metadata\": {},\n    \"name\": \"Small Rubber Bottle\",\n    \"price_cents\": 3529,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.145Z\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"b743ad41cde0e46e8c07da39608044ab\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "08bff820-3dfa-4592-8d30-dbcf1360d872",
+  "x-runtime": "0.006940",
+  "vary": "Origin",
+  "content-length": "240"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

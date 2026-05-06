@@ -6,7 +6,7 @@ require 'rspec_api_documentation/dsl'
 resource 'v1 Users' do
   header 'Content-Type', 'application/json'
 
-  let!(:user) { create(:user) }
+  let!(:user) { create(:user, role: 'customer') }
 
   get '/api/v1/users/profile' do
     let!(:headers) { auth_headers(user) }

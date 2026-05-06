@@ -1,0 +1,49 @@
+{
+  "resource": "v1 Products",
+  "resource_explanation": null,
+  "http_method": "GET",
+  "route": "/api/v1/products",
+  "description": "GET products",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "GET",
+      "request_path": "/api/v1/products",
+      "request_body": "{}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJmNTg0YTdkZS1hMjQxLTQ5NGItODMxYy1mY2U2NzUwMzM2ZmIiLCJzdWIiOiI5Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzc4MDY5MzQ5LCJleHAiOjE3NzgxNTU3NDl9.b08HpbuSptX6aYVysnHwkQ3LcNlrEdLZgT1OZ68-R68",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {
+        "{}": null
+      },
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"products\": [\n    {\n      \"id\": 1,\n      \"active\": true,\n      \"created_at\": \"2026-05-06T12:09:09.051Z\",\n      \"description\": \"Eaque doloremque inventore voluptatibus.\",\n      \"metadata\": {},\n      \"name\": \"Incredible Leather Shirt\",\n      \"price_cents\": 2142,\n      \"price_currency\": \"USD\",\n      \"updated_at\": \"2026-05-06T12:09:09.051Z\"\n    },\n    {\n      \"id\": 2,\n      \"active\": true,\n      \"created_at\": \"2026-05-06T12:09:09.053Z\",\n      \"description\": \"Aspernatur sapiente est quia.\",\n      \"metadata\": {},\n      \"name\": \"Intelligent Cotton Bench\",\n      \"price_cents\": 5317,\n      \"price_currency\": \"USD\",\n      \"updated_at\": \"2026-05-06T12:09:09.053Z\"\n    },\n    {\n      \"id\": 3,\n      \"active\": true,\n      \"created_at\": \"2026-05-06T12:09:09.055Z\",\n      \"description\": \"Optio dolorem quibusdam iure.\",\n      \"metadata\": {},\n      \"name\": \"Sleek Cotton Knife\",\n      \"price_cents\": 6359,\n      \"price_currency\": \"USD\",\n      \"updated_at\": \"2026-05-06T12:09:09.055Z\"\n    }\n  ],\n  \"count\": 3\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "per-page": "20",
+  "total": "3",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"5856729c8916f0fd95bc9b41e798eb84\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "95977eed-b751-4709-83e4-fa593e92ceb6",
+  "x-runtime": "0.015909",
+  "vary": "Origin",
+  "content-length": "746"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

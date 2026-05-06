@@ -47,6 +47,8 @@ Rails.application.routes.draw do
           patch :profile, to: 'users#update_profile'
         end
       end
+
+      resources :products, only: %i[index show create update destroy]
     end
   end
 
