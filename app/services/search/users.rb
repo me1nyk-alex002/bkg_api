@@ -3,7 +3,7 @@
 class Search::Users < BaseSearch
   FORM_OPTIONS = {
     by_id: '*',
-    by_free_text: '*',
+    by_free_text: '*'
   }.freeze
   PERMITTED_ATTRIBUTES = FORM_OPTIONS.keys
 
