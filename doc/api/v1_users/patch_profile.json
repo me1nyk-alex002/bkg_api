@@ -1,0 +1,45 @@
+{
+  "resource": "v1 Users",
+  "resource_explanation": null,
+  "http_method": "PATCH",
+  "route": "/api/v1/users/profile",
+  "description": "PATCH profile",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "PATCH",
+      "request_path": "/api/v1/users/profile",
+      "request_body": "{\"user\":{\"email\":\"kenneth@cassin.test\",\"password\":\"password\"}}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI2NDMyYzk1NC1kYjJhLTQ4YjgtYWU4NC05MTM0MzJjMTQ2NWUiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2MDgzOCwiZXhwIjoxNzc4MTQ3MjM4fQ.NihAGQy5dqUApybDoPmS_z1pTGK8IMC6Tx9SxD8_HG0",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"user\": {\n    \"id\": 10,\n    \"created_at\": \"2026-05-06T09:47:18.722Z\",\n    \"email\": \"joi@kub.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"0086c81ea6b1bf16a65277481aafbd6c\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "14eba285-9d18-4169-baeb-0c4d13cda251",
+  "x-runtime": "0.002967",
+  "vary": "Origin",
+  "content-length": "140"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

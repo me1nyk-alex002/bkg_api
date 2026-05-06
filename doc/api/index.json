@@ -1,0 +1,85 @@
+{
+  "resources": [
+    {
+      "name": "v1 Users",
+      "explanation": null,
+      "examples": [
+        {
+          "description": "GET profile",
+          "link": "v1_users/get_profile.json",
+          "groups": "all",
+          "route": "/api/v1/users/profile",
+          "method": "get"
+        },
+        {
+          "description": "PATCH profile",
+          "link": "v1_users/patch_profile.json",
+          "groups": "all",
+          "route": "/api/v1/users/profile",
+          "method": "patch"
+        }
+      ]
+    },
+    {
+      "name": "v1 Users > Authentication",
+      "explanation": null,
+      "examples": [
+        {
+          "description": "DELETE sign_out",
+          "link": "v1_users_>_authentication/delete_sign_out.json",
+          "groups": "all",
+          "route": "/api/v1/users/sign_out",
+          "method": "delete"
+        },
+        {
+          "description": "PATCH password",
+          "link": "v1_users_>_authentication/patch_password.json",
+          "groups": "all",
+          "route": "/api/v1/users/password",
+          "method": "patch"
+        },
+        {
+          "description": "POST passwords",
+          "link": "v1_users_>_authentication/post_passwords.json",
+          "groups": "all",
+          "route": "/api/v1/users/password",
+          "method": "post"
+        },
+        {
+          "description": "POST sign_in [invalid]",
+          "link": "v1_users_>_authentication/post_sign_in_[invalid].json",
+          "groups": "all",
+          "route": "/api/v1/users/sign_in",
+          "method": "post"
+        },
+        {
+          "description": "POST sign_in [valid]",
+          "link": "v1_users_>_authentication/post_sign_in_[valid].json",
+          "groups": "all",
+          "route": "/api/v1/users/sign_in",
+          "method": "post"
+        },
+        {
+          "description": "PUT invitation",
+          "link": "v1_users_>_authentication/put_invitation.json",
+          "groups": "all",
+          "route": "/api/v1/users/invitation",
+          "method": "put"
+        }
+      ]
+    },
+    {
+      "name": "v1 Users > Registration",
+      "explanation": null,
+      "examples": [
+        {
+          "description": "PSOT users",
+          "link": "v1_users_>_registration/psot_users.json",
+          "groups": "all",
+          "route": "/api/v1/users",
+          "method": "post"
+        }
+      ]
+    }
+  ]
+}

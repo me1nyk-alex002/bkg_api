@@ -1,0 +1,62 @@
+{
+  "resource": "v1 Users > Authentication",
+  "resource_explanation": null,
+  "http_method": "PUT",
+  "route": "/api/v1/users/invitation",
+  "description": "PUT invitation",
+  "explanation": null,
+  "parameters": [
+    {
+      "scope": "user",
+      "required": true,
+      "name": "invitation_token",
+      "description": "User invitation token"
+    },
+    {
+      "scope": "user",
+      "required": true,
+      "name": "password",
+      "description": "User password"
+    },
+    {
+      "scope": "user",
+      "required": true,
+      "name": "password_confirmation",
+      "description": "User password confirmation"
+    }
+  ],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "PUT",
+      "request_path": "/api/v1/users/invitation",
+      "request_body": "{\"user\":{\"invitation_token\":\"zuSMebmV8kUu2F9ik2EX\",\"password\":\"qtFikMeC6KY5g\",\"password_confirmation\":\"qtFikMeC6KY5g\"}}",
+      "request_headers": {
+        "Content-Type": "application/json",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"user\": {\n    \"id\": 1,\n    \"created_at\": \"2026-05-06T09:47:18.332Z\",\n    \"email\": \"sheila@ortiz.test\",\n    \"invitation_accepted_at\": \"2026-05-06T09:47:18.452Z\",\n    \"invitation_sent_at\": \"2026-05-06T09:47:18.371Z\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"26b862612ec35ae10dbd43970ada05d4\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "2d44cdf5-904f-43c0-93b8-826cc1d610ae",
+  "x-runtime": "0.023502",
+  "vary": "Origin",
+  "content-length": "185"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

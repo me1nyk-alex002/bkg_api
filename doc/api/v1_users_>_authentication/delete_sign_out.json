@@ -1,0 +1,40 @@
+{
+  "resource": "v1 Users > Authentication",
+  "resource_explanation": null,
+  "http_method": "DELETE",
+  "route": "/api/v1/users/sign_out",
+  "description": "DELETE sign_out",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "DELETE",
+      "request_path": "/api/v1/users/sign_out",
+      "request_body": null,
+      "request_headers": {
+        "Host": "example.org",
+        "Content-Type": "application/x-www-form-urlencoded",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/x-www-form-urlencoded",
+      "response_status": 204,
+      "response_status_text": "No Content",
+      "response_body": "[binary data]",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "cache-control": "no-cache",
+  "x-request-id": "4a363446-22b5-4887-8bf1-01656b6f9ed4",
+  "x-runtime": "0.004293",
+  "vary": "Origin"
+},
+      "response_content_type": null,
+      "curl": null
+    }
+  ]
+}
