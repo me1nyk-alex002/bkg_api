@@ -31,7 +31,7 @@ gem 'puma', '~> 7.2'
 gem 'pundit', '~> 2.5', '>= 2.5.2'
 gem 'rack-cors', '~> 3.0'
 gem 'slack-notifier', '~> 2.4'
-gem 'stripe', '~> 14.0'
+gem 'stripe', '~> 19.1'
 # gem 'rails_performance', '~> 1.6' # requires redis
 gem 'r_creds', '~> 1.3'
 gem 'readymade', '~> 0.4.4'
