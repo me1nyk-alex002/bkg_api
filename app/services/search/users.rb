@@ -1,11 +1,9 @@
 # frozen_string_literal: true
 
 class Search::Users < BaseSearch
-  ORDER_OPTIONS = order_options
   FORM_OPTIONS = {
     by_id: '*',
     by_free_text: '*',
-    order_by: ORDER_OPTIONS
   }.freeze
   PERMITTED_ATTRIBUTES = FORM_OPTIONS.keys
 

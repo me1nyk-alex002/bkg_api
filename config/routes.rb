@@ -37,6 +37,7 @@ Rails.application.routes.draw do
   mount with_admin_auth.call(MissionControl::Jobs::Engine), at: '/jobs'
   mount with_admin_auth.call(SolidCacheDashboard::Engine) => '/solid-cache'
   root to: 'development_pages#home'
+  get '/api/docs', to: 'apidocs#index'
 
   namespace :api, defaults: { format: :json } do
     namespace :v1 do
@@ -46,16 +47,6 @@ Rails.application.routes.draw do
           patch :profile, to: 'users#update_profile'
         end
       end
-    end
-  end
-  get '/api/docs', to: 'apidocs#index'
-  with_admin_auth = lambda do |app|
-    Rack::Builder.new do
-      use Rack::Auth::Basic do |username, password|
-        ActiveSupport::SecurityUtils.secure_compare(Digest::SHA256.hexdigest(username), Digest::SHA256.hexdigest(RCreds.fetch(:admin, :username))) &
-          ActiveSupport::SecurityUtils.secure_compare(Digest::SHA256.hexdigest(password), Digest::SHA256.hexdigest(RCreds.fetch(:admin, :password)))
-      end
-      run app
     end
   end
 

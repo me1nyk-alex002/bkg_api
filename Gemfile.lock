@@ -469,6 +469,7 @@ GEM
     stimulus-rails (1.3.4)
       railties (>= 6.0.0)
     stringio (3.2.0)
+    stripe (14.0.0)
     sweet_staging (0.1.2)
       awesome_print
       open3
@@ -570,6 +571,7 @@ DEPENDENCIES
   solid_cache_dashboard (~> 0.2.0)
   solid_queue (~> 1.3, >= 1.3.2)
   stimulus-rails
+  stripe (~> 14.0)
   sweet_staging (~> 0.1.2)
   tzinfo-data (~> 1.2025, >= 1.2025.3)
   webmock (~> 3.26, >= 3.26.1)
@@ -753,6 +755,7 @@ CHECKSUMS
   solid_queue (1.4.0) sha256=e6a18d196f0b27cb6e3c77c5b31258b05fb634f8ed64fb1866ed164047216c2a
   stimulus-rails (1.3.4) sha256=765676ffa1f33af64ce026d26b48e8ffb2e0b94e0f50e9119e11d6107d67cb06
   stringio (3.2.0) sha256=c37cb2e58b4ffbd33fe5cd948c05934af997b36e0b6ca6fdf43afa234cf222e1
+  stripe (14.0.0) sha256=320cc542ea26ec4c01611fd097bb5c403665ff3758c895f795cf40855fc173eb
   sweet_staging (0.1.2) sha256=b6a70fa94b83f71a1f830735f07cc3e08be02320be1a316a16d68ba11a36b33d
   temple (0.8.2) sha256=c12071214346c606dbd219b4117276d04a9f2c20d65e66a66b2c4ec18efc1f18
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
