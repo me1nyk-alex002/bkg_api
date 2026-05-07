@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem 'rails', '~> 8.0.5'
+gem 'rails', '~> 8.1.3'
 
 gem 'action_scope', '~> 0.1.2'
 gem 'api-pagination', '~> 6.0'
