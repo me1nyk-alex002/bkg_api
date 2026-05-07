@@ -6,7 +6,7 @@ source 'https://rubygems.org'
 gem 'rails', '~> 8.0.5'
 
 gem 'action_scope', '~> 0.1.2'
-gem 'api-pagination', '~> 6.0'
+gem 'api-pagination', '~> 7.1'
 gem 'apitome', '~> 0.3.1'
 gem 'audited', '~> 5.8'
 gem 'blueprinter', '~> 1.2', '>= 1.2.1'

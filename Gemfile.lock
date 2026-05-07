@@ -77,7 +77,7 @@ GEM
       uri (>= 0.13.1)
     addressable (2.9.0)
       public_suffix (>= 2.0.2, < 8.0)
-    api-pagination (6.0.0)
+    api-pagination (7.1.0)
     apitome (0.3.1)
       kramdown
       railties
@@ -522,7 +522,7 @@ PLATFORMS
 
 DEPENDENCIES
   action_scope (~> 0.1.2)
-  api-pagination (~> 6.0)
+  api-pagination (~> 7.1)
   apitome (~> 0.3.1)
   audited (~> 5.8)
   blueprinter (~> 1.2, >= 1.2.1)
@@ -591,7 +591,7 @@ CHECKSUMS
   activestorage (8.0.5) sha256=25898a3f8f8aced15ea6a8578cb56955acf3a96ad931e000b2e77e9c8db43df3
   activesupport (8.0.5) sha256=37f213ff6a37cf3fadfa1a28c1a9678e2cb73b59bb9ebd0eeeca653cccadcb23
   addressable (2.9.0) sha256=7fdf6ac3660f7f4e867a0838be3f6cf722ace541dd97767fa42bc6cfa980c7af
-  api-pagination (6.0.0) sha256=4e8918fc36b7c1cb101f37ef291cae2f69dcb3f288c3c9243b3f403cc514be85
+  api-pagination (7.1.0) sha256=ed82836df4435353617f69c3f330c3c282774ea74be9199afe78f0ef941fd0e3
   apitome (0.3.1) sha256=7698009c4bf363b22c70d137244ecd785ac97b8537562cb1d0f30a62e06ac318
   ar_lazy_preload (1.1.2) sha256=9a864086da4417bcf693194e43f008e0e861390e76978901c9606cd6e54bbf60
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
