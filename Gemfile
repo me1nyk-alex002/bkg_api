@@ -11,7 +11,7 @@ gem 'apitome', '~> 0.3.1'
 gem 'audited', '~> 5.8'
 gem 'blueprinter', '~> 1.2', '>= 1.2.1'
 gem 'bootsnap', require: false
-gem 'devise_invitable', '~> 2.0', '>= 2.0.11'
+gem 'devise_invitable', '~> 2.0'
 gem 'devise-jwt', '~> 0.13.0'
 gem 'dotenv-rails', '~> 3.2'
 gem 'faraday', '~> 2.14', '>= 2.14.1'
