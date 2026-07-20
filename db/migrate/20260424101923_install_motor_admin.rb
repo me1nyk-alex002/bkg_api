@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+# rubocop:disable Metrics/ClassLength
 class InstallMotorAdmin < ActiveRecord::Migration[8.0]
   def self.up
     create_table :motor_queries do |t|
@@ -271,3 +272,4 @@ class InstallMotorAdmin < ActiveRecord::Migration[8.0]
     drop_table :motor_reminders
   end
 end
+# rubocop:enable Metrics/ClassLength

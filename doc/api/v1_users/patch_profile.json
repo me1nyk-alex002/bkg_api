@@ -11,11 +11,11 @@
     {
       "request_method": "PATCH",
       "request_path": "/api/v1/users/profile",
-      "request_body": "{\"user\":{\"email\":\"kenneth@cassin.test\",\"password\":\"password\"}}",
+      "request_body": "{\"user\":{\"email\":\"hannelore.mclaughlin@russel-abernathy.example\",\"password\":\"password\",\"role\":\"customer\"}}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI2NDMyYzk1NC1kYjJhLTQ4YjgtYWU4NC05MTM0MzJjMTQ2NWUiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2MDgzOCwiZXhwIjoxNzc4MTQ3MjM4fQ.NihAGQy5dqUApybDoPmS_z1pTGK8IMC6Tx9SxD8_HG0",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI1MDI0Y2ZkYi0yNWNhLTQxMGMtOThkMy00MjIzNjQzY2FiMmQiLCJzdWIiOiIyMyIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.aUjbk9A8mHt-cUUTqnTU-wJr-03RReqNCg8190L5gDo",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -23,7 +23,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"user\": {\n    \"id\": 10,\n    \"created_at\": \"2026-05-06T09:47:18.722Z\",\n    \"email\": \"joi@kub.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
+      "response_body": "{\n  \"user\": {\n    \"id\": 23,\n    \"created_at\": \"2026-05-06T12:09:09.249Z\",\n    \"email\": \"marvella@wehner.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -31,12 +31,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"0086c81ea6b1bf16a65277481aafbd6c\"",
+  "etag": "W/\"17183bacfeca34241890e29cd31265df\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "14eba285-9d18-4169-baeb-0c4d13cda251",
-  "x-runtime": "0.002967",
+  "x-request-id": "6464ee49-e117-4869-bdc4-03c4839fbe07",
+  "x-runtime": "0.002536",
   "vary": "Origin",
-  "content-length": "140"
+  "content-length": "148"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

@@ -15,7 +15,7 @@
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJhNzc2MjRkMS1iNWMyLTQyNTMtYTY1Zi1iMDJiZDM1ZjZmMjIiLCJzdWIiOiI5Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzc4MDYwODM4LCJleHAiOjE3NzgxNDcyMzh9._t5ac_RAeBjK8BZUsq3jksE-KqhKqC3tqTwynMPLb8s",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJmYzAyNTJhMC1mMjkyLTRlNzItYWVlZS03YTU4ODU5NzhhNjQiLCJzdWIiOiIyMiIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.YA6T2YPrBzUkMqFvtI1f4k3AbxAIzl5MT_3QVhV3HUs",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -25,7 +25,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"user\": {\n    \"id\": 9,\n    \"created_at\": \"2026-05-06T09:47:18.706Z\",\n    \"email\": \"yen.stark@spencer.test\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
+      "response_body": "{\n  \"user\": {\n    \"id\": 22,\n    \"created_at\": \"2026-05-06T12:09:09.239Z\",\n    \"email\": \"rosetta_collier@auer.test\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -33,12 +33,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"9ac3b701aae9400aae5d8015e7db5f0c\"",
+  "etag": "W/\"63fe140e6367be6a88b8ea335651e7a6\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "a10c92e6-d817-43f2-a9bf-c10ada3f054f",
-  "x-runtime": "0.005876",
+  "x-request-id": "39cc95c6-c81e-4e81-b5a8-66dcf0b4da85",
+  "x-runtime": "0.002956",
   "vary": "Origin",
-  "content-length": "146"
+  "content-length": "150"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

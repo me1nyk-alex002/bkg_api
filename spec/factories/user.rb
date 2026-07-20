@@ -4,6 +4,7 @@ FactoryBot.define do
   factory :user do
     email { Faker::Internet.email }
     password { 'password' }
+    role { 'customer' }
 
     trait :with_accepted_invitation do
       invitation_accepted_at { Time.current }

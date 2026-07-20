@@ -1,0 +1,44 @@
+verify_signatures: false
+
+PreCommit:
+  ALL:
+    exclude:
+      - 'node_modules/**/*'
+
+  AuthorName:
+    enabled: false
+
+  AuthorEmail:
+    enabled: false
+
+  BundlerAudit:
+    enabled: true
+    description: 'Check for vulnerable versions of gems'
+    required_executable: 'bundler-audit'
+    command: ['bundle', 'exec', 'bundle-audit']
+    flags: ['check', '--update']
+    on_fail: 'warn'
+
+  Brakeman:
+    enabled: true
+    description: 'Check for security vulnerabilities'
+    required_executable: 'brakeman'
+    command: ['bundle', 'exec', 'brakeman']
+    flags: ['--exit-on-warn', '--except', 'MassAssignment,PermitAttributes,SendFile']
+
+  Fasterer:
+    enabled: true
+    description: 'Analyzing for potential speed improvements'
+    required_executable: 'fasterer'
+    command: ['bundle', 'exec', 'fasterer']
+    include: '**/*.rb'
+
+  RuboCop:
+    enabled: true
+    description: 'Analyze with RuboCop'
+    required_executable: 'rubocop'
+    command: ['bundle', 'exec', 'rubocop']
+
+PreRebase:
+  MergedCommits:
+    enabled: false

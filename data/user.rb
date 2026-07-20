@@ -10,7 +10,5 @@ class User < ApplicationRecord
          :recoverable, :validatable, :timeoutable, jwt_revocation_strategy: self,
                                                    lock_strategy: :none, unlock_strategy: :none
 
-  def role
-    'admin'
-  end
+  enum :role, { customer: 0, manager: 1, admin: 2 }
 end
