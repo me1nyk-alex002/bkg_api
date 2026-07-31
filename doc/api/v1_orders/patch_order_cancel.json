@@ -1,0 +1,45 @@
+{
+  "resource": "v1 Orders",
+  "resource_explanation": null,
+  "http_method": "PATCH",
+  "route": "api/v1/orders/:id/cancel",
+  "description": "PATCH order cancel",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "PATCH",
+      "request_path": "api/v1/orders/11/cancel",
+      "request_body": "{\"order\":{\"customer_cancellation_reason\":\"changed my mind\"}}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI5ZGI5NTQ2MC0yZTEyLTRhOTctYjcxYi1iN2YwZmEyNTAwZjIiLCJzdWIiOiIyMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyNywiZXhwIjoxNzg1NTc3NzI3fQ.ArMfP-p_EeBfrWFITrF7h0bP5bKGQ4xk1RUzx7xQj0c",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {},
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"order\": {\n    \"id\": 11,\n    \"amount_due\": \"0.0\",\n    \"amount_paid\": \"0.0\",\n    \"created_at\": \"2026-07-31T09:48:47.815Z\",\n    \"currency\": \"USD\",\n    \"metadata\": {\n      \"customer_cancellation_reason\": \"changed my mind\"\n    },\n    \"paid_at\": null,\n    \"status\": \"cancelled\",\n    \"updated_at\": \"2026-07-31T09:48:47.824Z\",\n    \"uuid\": \"e55fc151-09c2-48b8-94a8-36d7d9fd4e04\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"f8e3ef27d6e4629425c919438253a311\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "a072aee6-eb97-4806-94a8-d5a2e9350f58",
+  "x-runtime": "0.009027",
+  "vary": "Origin",
+  "content-length": "299"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

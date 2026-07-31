@@ -9,3 +9,7 @@ customer:
     create: false
     update: false
     destroy: false
+  order:
+    read: true
+    create: true
+    cancel: true

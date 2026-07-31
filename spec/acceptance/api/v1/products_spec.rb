@@ -64,7 +64,7 @@ resource 'v1 Products' do
     end
 
     context 'when params are invalid', document: false do
-      let(:params) { { product: attributes_for(:product, price_cents: -1) } }
+      let(:params) { { product: attributes_for(:product, price: -1) } }
 
       it 'POST product[invalid]' do
         do_request
@@ -95,7 +95,7 @@ resource 'v1 Products' do
     end
 
     context 'with invalid params', document: false do
-      let(:params) { { product: attributes_for(:product, price_cents: -1) } }
+      let(:params) { { product: attributes_for(:product, price: -1) } }
 
       it 'PATCH product[invalid]' do
         do_request(id: product.id)

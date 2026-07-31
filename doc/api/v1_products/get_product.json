@@ -10,12 +10,12 @@
   "requests": [
     {
       "request_method": "GET",
-      "request_path": "/api/v1/products/4",
+      "request_path": "/api/v1/products/6",
       "request_body": "{}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJhMGFiNDRlOC0zYzM4LTQzYWYtYjQ1ZC0xMjg1NmZmMTMwZDkiLCJzdWIiOiIxMCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.mxsT0mVF9YA8XrDOzDI4S7o1t0_lF6JMIGlNFef3mG0",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJhMmVkNmY4Yy0wMjc1LTRjMzMtODkyOC05YTE2Njk4ODJiMGYiLCJzdWIiOiIyNiIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyNywiZXhwIjoxNzg1NTc3NzI3fQ.b0svUoAxzYMnlrjA_m9zXNxVkh3i8NzsqaLYaHhZ8rU",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -25,7 +25,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"product\": {\n    \"id\": 4,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.080Z\",\n    \"description\": \"Repudiandae nisi ut eum.\",\n    \"metadata\": {},\n    \"name\": \"Mediocre Paper Watch\",\n    \"price_cents\": 6490,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.080Z\"\n  }\n}",
+      "response_body": "{\n  \"product\": {\n    \"id\": 6,\n    \"active\": true,\n    \"created_at\": \"2026-07-31T09:48:47.921Z\",\n    \"description\": \"Dolor fuga aliquid voluptas.\",\n    \"metadata\": {},\n    \"name\": \"Rustic Copper Bag\",\n    \"price\": \"85.15\",\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-07-31T09:48:47.921Z\"\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -33,12 +33,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"084709e65f58d8aef9a531d9fc7749df\"",
+  "etag": "W/\"25295d8a4c9d96985ddd3772b56bc588\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "3a4a78be-75d6-4f72-9bb9-473fdbf0fa25",
-  "x-runtime": "0.004709",
+  "x-request-id": "9ca30cfa-5dd0-4758-acaf-218b296362b6",
+  "x-runtime": "0.005134",
   "vary": "Origin",
-  "content-length": "241"
+  "content-length": "239"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

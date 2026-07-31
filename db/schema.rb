@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2026_05_06_114020) do
+ActiveRecord::Schema[8.0].define(version: 2026_07_20_104908) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -256,15 +256,41 @@ ActiveRecord::Schema[8.0].define(version: 2026_05_06_114020) do
     t.index ["name"], name: "motor_tags_name_unique_index", unique: true
   end
 
+  create_table "order_items", force: :cascade do |t|
+    t.bigint "product_id", null: false
+    t.bigint "order_id", null: false
+    t.integer "quantity", default: 1, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["order_id"], name: "index_order_items_on_order_id"
+    t.index ["product_id"], name: "index_order_items_on_product_id"
+  end
+
+  create_table "orders", force: :cascade do |t|
+    t.bigint "user_id", null: false
+    t.string "uuid", null: false
+    t.integer "status", default: 0, null: false
+    t.string "currency", default: "USD", null: false
+    t.decimal "amount_due", default: "0.0", null: false
+    t.decimal "amount_paid", default: "0.0", null: false
+    t.string "stripe_payment_intent_id"
+    t.datetime "paid_at"
+    t.jsonb "metadata", default: {}, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["user_id"], name: "index_orders_on_user_id"
+  end
+
   create_table "products", force: :cascade do |t|
     t.string "name", null: false
     t.text "description", null: false
-    t.integer "price_cents", null: false
+    t.decimal "price", precision: 10, scale: 2, null: false
     t.string "price_currency", null: false
     t.boolean "active", default: true, null: false
     t.jsonb "metadata", default: {}, null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.datetime "deactivated_at"
   end
 
   create_table "solid_cache_dashboard_events", force: :cascade do |t|
@@ -315,4 +341,7 @@ ActiveRecord::Schema[8.0].define(version: 2026_05_06_114020) do
   add_foreign_key "motor_note_tag_tags", "motor_note_tags", column: "tag_id"
   add_foreign_key "motor_note_tag_tags", "motor_notes", column: "note_id"
   add_foreign_key "motor_taggable_tags", "motor_tags", column: "tag_id"
+  add_foreign_key "order_items", "orders"
+  add_foreign_key "order_items", "products"
+  add_foreign_key "orders", "users"
 end

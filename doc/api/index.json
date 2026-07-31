@@ -1,6 +1,40 @@
 {
   "resources": [
     {
+      "name": "v1 Orders",
+      "explanation": null,
+      "examples": [
+        {
+          "description": "GET order",
+          "link": "v1_orders/get_order.json",
+          "groups": "all",
+          "route": "/api/v1/orders/:id",
+          "method": "get"
+        },
+        {
+          "description": "GET orders",
+          "link": "v1_orders/get_orders.json",
+          "groups": "all",
+          "route": "/api/v1/orders",
+          "method": "get"
+        },
+        {
+          "description": "PATCH order cancel",
+          "link": "v1_orders/patch_order_cancel.json",
+          "groups": "all",
+          "route": "api/v1/orders/:id/cancel",
+          "method": "patch"
+        },
+        {
+          "description": "POST order",
+          "link": "v1_orders/post_order.json",
+          "groups": "all",
+          "route": "api/v1/orders",
+          "method": "post"
+        }
+      ]
+    },
+    {
       "name": "v1 Products",
       "explanation": null,
       "examples": [

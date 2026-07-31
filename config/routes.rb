@@ -49,6 +49,12 @@ Rails.application.routes.draw do
       end
 
       resources :products, only: %i[index show create update destroy]
+
+      resources :orders, only: %i[index show create] do
+        member do
+          patch :cancel
+        end
+      end
     end
   end
 

@@ -11,11 +11,11 @@
     {
       "request_method": "PATCH",
       "request_path": "/api/v1/users/profile",
-      "request_body": "{\"user\":{\"email\":\"hannelore.mclaughlin@russel-abernathy.example\",\"password\":\"password\",\"role\":\"customer\"}}",
+      "request_body": "{\"user\":{\"email\":\"keven_kuphal@wintheiser-runolfsson.example\",\"password\":\"password\",\"role\":\"customer\"}}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI1MDI0Y2ZkYi0yNWNhLTQxMGMtOThkMy00MjIzNjQzY2FiMmQiLCJzdWIiOiIyMyIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.aUjbk9A8mHt-cUUTqnTU-wJr-03RReqNCg8190L5gDo",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJkMTg1OTNkOC03MDYyLTQ2OTktYjhjMS02ODM4M2NmZDRiZjMiLCJzdWIiOiIzOSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyOCwiZXhwIjoxNzg1NTc3NzI4fQ.zo-Sgp7GmJv6Dbz35xCzxRPAwrovB8s8SRGI-_7q8uU",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -23,7 +23,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"user\": {\n    \"id\": 23,\n    \"created_at\": \"2026-05-06T12:09:09.249Z\",\n    \"email\": \"marvella@wehner.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
+      "response_body": "{\n  \"user\": {\n    \"id\": 39,\n    \"created_at\": \"2026-07-31T09:48:48.124Z\",\n    \"email\": \"emilio_funk@brakus.test\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -31,10 +31,10 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"17183bacfeca34241890e29cd31265df\"",
+  "etag": "W/\"4deffdf804b60582c2d95f7531e7b6b5\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "6464ee49-e117-4869-bdc4-03c4839fbe07",
-  "x-runtime": "0.002536",
+  "x-request-id": "d946911f-4af8-41c5-91f9-df112196aaf0",
+  "x-runtime": "0.003159",
   "vary": "Origin",
   "content-length": "148"
 },

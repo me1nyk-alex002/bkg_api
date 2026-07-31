@@ -1,0 +1,100 @@
+# AI ignore baseline — distributed to every repo (AC7).
+# Keeps secrets, build artefacts and vendored code out of agent context BY DEFAULT.
+# Per-technology repos layer additional patterns on top of this file (via each
+# tech's own .aiignore); they must never remove a secret/credential pattern here.
+#
+# SINGLE SOURCE OF TRUTH: this .aiignore is the only ignore file in the tree.
+# tools/render.py fans it out at sync time into each tool's conventional name
+# (.copilotignore, .aiexclude, .claudeignore, .cursorignore). Do not commit
+# per-tool copies — see the "AI ignore files" section in the repo README.md.
+
+# ── Secrets & credentials ──────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+*.crt
+secrets.*
+credentials.*
+*credentials*.json
+.netrc
+.npmrc
+.pypirc
+*.tfstate
+*.tfstate.*
+.aws/
+.ssh/
+
+# ── Build output & caches ──────────────────────────────────────────────
+dist/
+build/
+out/
+target/
+coverage/
+.cache/
+tmp/
+*.log
+
+# ── Dependencies & vendored code ───────────────────────────────────────
+node_modules/
+vendor/
+vendor/bundle/
+.venv/
+venv/
+__pycache__/
+*.pyc
+Pods/
+
+# ── Large / binary artefacts (noise, not context) ──────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.dmg
+*.iso
+*.mp4
+*.mov
+*.sqlite3
+*.db
+
+# Ruby / Rails AI ignore — LAYERS ON TOP of shared/.aiignore (AC7).
+# This file only adds Rails paths; the shared baseline supplies the secret/build rules.
+# tools/render.py concatenates shared + this file and writes the result to each
+# tool's ignore filename at sync time. This is the only Ruby ignore file to edit.
+
+# ── Rails secrets & credentials ────────────────────────────────────────
+config/master.key
+config/credentials/*.key
+config/credentials*.yml.enc
+config/credentials.yml.enc
+config/database.yml
+config/secrets.yml
+.env
+*.env
+
+# ── Rails build / runtime dirs ─────────────────────────────────────────
+tmp/
+log/
+storage/
+public/assets/
+public/packs/
+public/packs-test/
+node_modules/
+.bundle/
+vendor/bundle/
+
+# ── Coverage / test artefacts ──────────────────────────────────────────
+coverage/
+spec/examples.txt
+.rspec_status
+
+# ── DB dumps ───────────────────────────────────────────────────────────
+*.sqlite3
+db/*.sqlite3

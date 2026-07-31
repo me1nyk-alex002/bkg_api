@@ -39,7 +39,7 @@ Suggested attributes:
 - `name:string`
 - `slug:string`
 - `description:text`
-- `price_cents:integer`
+- `price:integer`
 - `currency:string`
 - `stock_quantity:integer`
 - `active:boolean`
@@ -97,8 +97,8 @@ Suggested attributes:
 - `product_name:string`
 - `product_sku:string`
 - `quantity:integer`
-- `unit_price_cents:integer`
-- `total_price_cents:integer`
+- `unit_price:integer`
+- `total_price:integer`
 - `currency:string`
 - `metadata:jsonb`
 
