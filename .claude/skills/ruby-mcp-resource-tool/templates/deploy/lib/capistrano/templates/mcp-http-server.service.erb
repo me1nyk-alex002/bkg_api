@@ -1,0 +1,30 @@
+[Unit]
+Description=APP_NAME MCP HTTP Server
+After=network.target
+
+[Service]
+Type=simple
+User=<%= fetch(:user) %>
+WorkingDirectory=<%= current_path %>
+Environment="PATH=<%= fetch(:rvm_path) %>/gems/<%= fetch(:rvm_ruby_version) %>/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="GEM_HOME=<%= fetch(:rvm_path) %>/gems/<%= fetch(:rvm_ruby_version) %>"
+Environment="BUNDLE_PATH=<%= fetch(:rvm_path) %>/gems/<%= fetch(:rvm_ruby_version) %>"
+Environment="RAILS_ENV=<%= fetch(:rails_env) %>"
+Environment="MCP_ENABLED=true"
+Environment="MCP_HTTP_PORT=9393"
+Environment="MCP_HTTP_HOST=0.0.0.0"
+Environment="MCP_SESSION_TIMEOUT=3600"
+Environment="MCP_RATE_LIMIT_ENABLED=true"
+# --- OAuth 2.1 (must match the public URLs) ---
+Environment="MCP_CANONICAL_URI=https://YOUR_DOMAIN/mcp"
+Environment="MCP_AUTHORIZATION_SERVER_URL=https://YOUR_DOMAIN"
+Environment="MCP_ALLOW_LEGACY_TOKEN=true"
+ExecStart=/bin/bash -lc 'bundle exec bin/mcp-http-server'
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mcp-http-server
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+doctype html
+html
+  head
+    meta content='text/html; charset=UTF-8' http-equiv="Content-Type"
+    meta content="width=device-width,initial-scale=1" name="viewport"
+    = csrf_meta_tags
+    = csp_meta_tag
+    / Reuse your app's stylesheet(s). Adjust to your asset pipeline.
+    = stylesheet_link_tag 'application', media: 'all'
+  body
+    .container.d-flex.align-items-center.justify-content-center style="min-height: 100vh;"
+      .col-12.col-md-6.col-lg-4
+        = yield

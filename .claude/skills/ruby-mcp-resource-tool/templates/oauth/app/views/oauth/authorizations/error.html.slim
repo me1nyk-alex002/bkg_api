@@ -1,0 +1,7 @@
+.card
+  .card-body.text-center
+    h4.card-title.text-danger Authorization failed
+    p.text-secondary
+      | The authorization request could not be completed
+      = @error ? " (#{@error})." : '.'
+    = link_to 'Back', root_path, class: 'btn btn-primary mt-2'
