@@ -11,4 +11,6 @@ class User < ApplicationRecord
                                                    lock_strategy: :none, unlock_strategy: :none
 
   enum :role, { customer: 0, manager: 1, admin: 2 }
+
+  has_many :orders
 end

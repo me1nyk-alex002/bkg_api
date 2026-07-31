@@ -10,12 +10,12 @@
   "requests": [
     {
       "request_method": "PATCH",
-      "request_path": "api/v1/products/7",
-      "request_body": "{\"product\":{\"name\":\"Small Rubber Bottle\",\"description\":\"Iste soluta aut aliquam.\",\"price_cents\":3529,\"price_currency\":\"USD\",\"active\":true,\"metadata\":{}}}",
+      "request_path": "api/v1/products/9",
+      "request_body": "{\"product\":{\"name\":\"Awesome Concrete Pants\",\"description\":\"Nisi ut eos rerum.\",\"price\":75.81,\"price_currency\":\"USD\",\"active\":true,\"metadata\":{}}}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIxOTIyNjQ3OS1lMmM1LTQxZjEtYmVjZS1kOTBlYzJiZTczMDYiLCJzdWIiOiIxNSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.XpkX5c8_Ab2AnQiZjnv10S4WYlV36jqHvw4Y0k3xTs8",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiI1MTUwODNmZC1jZTlkLTRjZmYtOWMzNi1hMDJlODkzNjY4NDQiLCJzdWIiOiIzMSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyOCwiZXhwIjoxNzg1NTc3NzI4fQ.EOd3sUT3b5nse9bmofumh42b77BBjd78OoyGPW8HflA",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -23,7 +23,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"product\": {\n    \"id\": 7,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.138Z\",\n    \"description\": \"Iste soluta aut aliquam.\",\n    \"metadata\": {},\n    \"name\": \"Small Rubber Bottle\",\n    \"price_cents\": 3529,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.145Z\"\n  }\n}",
+      "response_body": "{\n  \"product\": {\n    \"id\": 9,\n    \"active\": true,\n    \"created_at\": \"2026-07-31T09:48:47.997Z\",\n    \"description\": \"Nisi ut eos rerum.\",\n    \"metadata\": {},\n    \"name\": \"Awesome Concrete Pants\",\n    \"price\": \"75.81\",\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-07-31T09:48:48.006Z\"\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -31,12 +31,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"b743ad41cde0e46e8c07da39608044ab\"",
+  "etag": "W/\"45823162a84735b9d52f45aa79a6200e\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "08bff820-3dfa-4592-8d30-dbcf1360d872",
-  "x-runtime": "0.006940",
+  "x-request-id": "64651347-3656-4656-8353-fbacf83d4fa0",
+  "x-runtime": "0.007859",
   "vary": "Origin",
-  "content-length": "240"
+  "content-length": "234"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

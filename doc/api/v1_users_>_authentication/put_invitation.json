@@ -30,7 +30,7 @@
     {
       "request_method": "PUT",
       "request_path": "/api/v1/users/invitation",
-      "request_body": "{\"user\":{\"invitation_token\":\"WDMcj1WxSZbwTSVaXiRP\",\"password\":\"w156rLE1XIXo9E0T\",\"password_confirmation\":\"w156rLE1XIXo9E0T\"}}",
+      "request_body": "{\"user\":{\"invitation_token\":\"3DAxd_y7AwBLMZsWnTqs\",\"password\":\"seW8SGh9F\",\"password_confirmation\":\"seW8SGh9F\"}}",
       "request_headers": {
         "Content-Type": "application/json",
         "Host": "example.org",
@@ -40,7 +40,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"user\": {\n    \"id\": 1,\n    \"created_at\": \"2026-05-06T12:09:08.677Z\",\n    \"email\": \"belkis.batz@gutkowski.test\",\n    \"invitation_accepted_at\": \"2026-05-06T12:09:08.794Z\",\n    \"invitation_sent_at\": \"2026-05-06T12:09:08.714Z\"\n  }\n}",
+      "response_body": "{\n  \"user\": {\n    \"id\": 1,\n    \"created_at\": \"2026-07-31T09:48:47.174Z\",\n    \"email\": \"sanford.wolff@franecki.test\",\n    \"invitation_accepted_at\": \"2026-07-31T09:48:47.349Z\",\n    \"invitation_sent_at\": \"2026-07-31T09:48:47.212Z\"\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -48,12 +48,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"079f42f59da315cce9a21e5b9bc0194f\"",
+  "etag": "W/\"8cc1c4e1fbd905a12f696d18e3202315\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "8b091bca-305f-40c3-bd25-4620d48d1812",
-  "x-runtime": "0.023074",
+  "x-request-id": "675c1998-0281-4280-ae21-fe7301ff2556",
+  "x-runtime": "0.025591",
   "vary": "Origin",
-  "content-length": "194"
+  "content-length": "195"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

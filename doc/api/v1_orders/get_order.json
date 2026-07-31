@@ -1,0 +1,47 @@
+{
+  "resource": "v1 Orders",
+  "resource_explanation": null,
+  "http_method": "GET",
+  "route": "/api/v1/orders/:id",
+  "description": "GET order",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "GET",
+      "request_path": "/api/v1/orders/7?id=7",
+      "request_body": "{}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIzMWVlY2Y3Ni0wZmUzLTRhYTctYTdhMC05YmY1Yzk3YmExNjAiLCJzdWIiOiIxNCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyNywiZXhwIjoxNzg1NTc3NzI3fQ.K4RfedjYFzr9qOeOzl3BOmb6_aO0z-wSRGnUSmUFu7o",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {
+        "id": "7"
+      },
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"order\": {\n    \"id\": 7,\n    \"amount_due\": \"0.0\",\n    \"amount_paid\": \"0.0\",\n    \"created_at\": \"2026-07-31T09:48:47.699Z\",\n    \"currency\": \"USD\",\n    \"metadata\": {},\n    \"order_items\": [],\n    \"paid_at\": null,\n    \"status\": \"pending\",\n    \"updated_at\": \"2026-07-31T09:48:47.699Z\",\n    \"uuid\": \"7010d768-f2cd-4cec-acc0-c883c6131a57\"\n  }\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"9535caf28d55def26925b0277cfec493\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "a3564196-964d-4ec2-971b-0e745ab363ca",
+  "x-runtime": "0.006825",
+  "vary": "Origin",
+  "content-length": "265"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

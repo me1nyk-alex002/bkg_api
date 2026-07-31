@@ -10,12 +10,12 @@
   "requests": [
     {
       "request_method": "DELETE",
-      "request_path": "api/v1/products/11",
+      "request_path": "api/v1/products/13",
       "request_body": "{}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIyZGZjYTdjNy04ZWM4LTQwMmMtYWU1Yi1kNDg2MzU3N2FlZDgiLCJzdWIiOiIxOSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.mjM7CV6ndD9PSAuGRY18kDEwK3Nn_sxM36D6PHOoHc4",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIyMjYzYjZkYi0yZjljLTQ5ZDYtOTBlNi0wMjZhY2I5NWU2OTYiLCJzdWIiOiIzNSIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyOCwiZXhwIjoxNzg1NTc3NzI4fQ.SJeAn2FguK5QzmKRveu4A8uScC0nUL_QdyzpOXbC1Fc",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -23,7 +23,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"product\": {\n    \"id\": 11,\n    \"active\": true,\n    \"created_at\": \"2026-05-06T12:09:09.197Z\",\n    \"description\": \"Quasi eos voluptate occaecati.\",\n    \"metadata\": {},\n    \"name\": \"Mediocre Leather Knife\",\n    \"price_cents\": 3195,\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-05-06T12:09:09.197Z\"\n  }\n}",
+      "response_body": "{\n  \"product\": {\n    \"id\": 13,\n    \"active\": true,\n    \"created_at\": \"2026-07-31T09:48:48.064Z\",\n    \"description\": \"Expedita voluptates quia doloribus.\",\n    \"metadata\": {},\n    \"name\": \"Rustic Linen Chair\",\n    \"price\": \"10.4\",\n    \"price_currency\": \"USD\",\n    \"updated_at\": \"2026-07-31T09:48:48.064Z\"\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -31,12 +31,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"5a79cc3ba2fed93154e6788bfbe9148c\"",
+  "etag": "W/\"528e67a9e7a910147add4dc3072b1fdc\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "85a52f26-2590-46fe-93b1-e7b37d519c94",
-  "x-runtime": "0.007200",
+  "x-request-id": "11069300-510f-450c-9935-82130396d803",
+  "x-runtime": "0.010065",
   "vary": "Origin",
-  "content-length": "250"
+  "content-length": "247"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

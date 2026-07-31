@@ -1,0 +1,49 @@
+{
+  "resource": "v1 Orders",
+  "resource_explanation": null,
+  "http_method": "GET",
+  "route": "/api/v1/orders",
+  "description": "GET orders",
+  "explanation": null,
+  "parameters": [],
+  "response_fields": [],
+  "requests": [
+    {
+      "request_method": "GET",
+      "request_path": "/api/v1/orders",
+      "request_body": "{}",
+      "request_headers": {
+        "Accept": "application/json",
+        "Content-Type": "application/json",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJkNWZkNjAzZi00MGZmLTQyMmItODYyMC05OWQ4OWY5OWU0NDYiLCJzdWIiOiI5Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzg1NDkxMzI3LCJleHAiOjE3ODU1Nzc3Mjd9.JSiRd7qMBH91Ff-GZiR4mUAfHTLHKSDZEijZLJ4PRnE",
+        "Host": "example.org",
+        "Cookie": ""
+      },
+      "request_query_parameters": {
+        "{}": null
+      },
+      "request_content_type": "application/json",
+      "response_status": 200,
+      "response_status_text": "OK",
+      "response_body": "{\n  \"orders\": [\n    {\n      \"id\": 1,\n      \"amount_due\": \"0.0\",\n      \"amount_paid\": \"0.0\",\n      \"created_at\": \"2026-07-31T09:48:47.622Z\",\n      \"currency\": \"USD\",\n      \"metadata\": {},\n      \"order_items\": [],\n      \"paid_at\": null,\n      \"status\": \"pending\",\n      \"updated_at\": \"2026-07-31T09:48:47.622Z\",\n      \"uuid\": \"0b831caf-6f16-47c8-9662-86e424d3a3fc\"\n    },\n    {\n      \"id\": 2,\n      \"amount_due\": \"0.0\",\n      \"amount_paid\": \"0.0\",\n      \"created_at\": \"2026-07-31T09:48:47.625Z\",\n      \"currency\": \"USD\",\n      \"metadata\": {},\n      \"order_items\": [],\n      \"paid_at\": null,\n      \"status\": \"pending\",\n      \"updated_at\": \"2026-07-31T09:48:47.625Z\",\n      \"uuid\": \"9fcf81ed-0f71-40de-8221-d59b962ef26c\"\n    },\n    {\n      \"id\": 3,\n      \"amount_due\": \"0.0\",\n      \"amount_paid\": \"0.0\",\n      \"created_at\": \"2026-07-31T09:48:47.627Z\",\n      \"currency\": \"USD\",\n      \"metadata\": {},\n      \"order_items\": [],\n      \"paid_at\": null,\n      \"status\": \"pending\",\n      \"updated_at\": \"2026-07-31T09:48:47.627Z\",\n      \"uuid\": \"8c70296d-baf2-4536-87dd-a78a77145d3a\"\n    }\n  ],\n  \"count\": 3\n}",
+      "response_headers": {
+  "x-frame-options": "SAMEORIGIN",
+  "x-xss-protection": "0",
+  "x-content-type-options": "nosniff",
+  "x-permitted-cross-domain-policies": "none",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "per-page": "20",
+  "total": "3",
+  "content-type": "application/json; charset=utf-8",
+  "etag": "W/\"f6d3732edc385a471396b40628712f85\"",
+  "cache-control": "max-age=0, private, must-revalidate",
+  "x-request-id": "aa41c49c-79fb-4121-aee3-c3745e9ea278",
+  "x-runtime": "0.031174",
+  "vary": "Origin",
+  "content-length": "790"
+},
+      "response_content_type": "application/json; charset=utf-8",
+      "curl": null
+    }
+  ]
+}

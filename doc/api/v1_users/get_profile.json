@@ -15,7 +15,7 @@
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
-        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJmYzAyNTJhMC1mMjkyLTRlNzItYWVlZS03YTU4ODU5NzhhNjQiLCJzdWIiOiIyMiIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc3ODA2OTM0OSwiZXhwIjoxNzc4MTU1NzQ5fQ.YA6T2YPrBzUkMqFvtI1f4k3AbxAIzl5MT_3QVhV3HUs",
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIxODc2ZWZiNy02ZTI3LTRmMDktODhjMy01MGMzNzI4MGVkNTAiLCJzdWIiOiIzOCIsInNjcCI6InVzZXIiLCJhdWQiOm51bGwsImlhdCI6MTc4NTQ5MTMyOCwiZXhwIjoxNzg1NTc3NzI4fQ._c5eluZ-eJitmHt5A1JYiTH9RQJw-t054bGhRzumBRs",
         "Host": "example.org",
         "Cookie": ""
       },
@@ -25,7 +25,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"user\": {\n    \"id\": 22,\n    \"created_at\": \"2026-05-06T12:09:09.239Z\",\n    \"email\": \"rosetta_collier@auer.test\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
+      "response_body": "{\n  \"user\": {\n    \"id\": 38,\n    \"created_at\": \"2026-07-31T09:48:48.112Z\",\n    \"email\": \"basil_jacobs@watsica.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -33,12 +33,12 @@
   "x-permitted-cross-domain-policies": "none",
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
-  "etag": "W/\"63fe140e6367be6a88b8ea335651e7a6\"",
+  "etag": "W/\"6ed1125c8f0fe855d0196221aafff2f7\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "x-request-id": "39cc95c6-c81e-4e81-b5a8-66dcf0b4da85",
-  "x-runtime": "0.002956",
+  "x-request-id": "e9fcb86c-42dc-4e66-98bc-1b69289592f3",
+  "x-runtime": "0.003561",
   "vary": "Origin",
-  "content-length": "150"
+  "content-length": "153"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null

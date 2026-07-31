@@ -24,7 +24,7 @@
     {
       "request_method": "POST",
       "request_path": "/api/v1/users/sign_in",
-      "request_body": "{\"user\":{\"email\":\"alda_ortiz@hilll-goyette.example\",\"password\":\"correct_password\"}}",
+      "request_body": "{\"user\":{\"email\":\"nikki_crona@wiza.example\",\"password\":\"correct_password\"}}",
       "request_headers": {
         "Accept": "application/json",
         "Content-Type": "application/json",
@@ -35,7 +35,7 @@
       "request_content_type": "application/json",
       "response_status": 200,
       "response_status_text": "OK",
-      "response_body": "{\n  \"data\": {\n    \"id\": 6,\n    \"created_at\": \"2026-05-06T12:09:08.982Z\",\n    \"email\": \"alda_ortiz@hilll-goyette.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null,\n    \"jwt_token\": \"eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIyNGM4ZGM2OS02MDM1LTQ5NDgtYjZkZS0yZjZjMjQyNDUzYWEiLCJzdWIiOiI2Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzc4MDY5MzQ4LCJleHAiOjE3NzgxNTU3NDh9.lqpaBXclAG-rXcKOR7udW_z93CTF3ypEdd6NgCIJjQo\"\n  }\n}",
+      "response_body": "{\n  \"data\": {\n    \"id\": 6,\n    \"created_at\": \"2026-07-31T09:48:47.510Z\",\n    \"email\": \"nikki_crona@wiza.example\",\n    \"invitation_accepted_at\": null,\n    \"invitation_sent_at\": null,\n    \"jwt_token\": \"eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIwMzBhZGE3Zi1iMWExLTQyY2YtYWMyMS1hOWM3Njk3YzQ2OTUiLCJzdWIiOiI2Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzg1NDkxMzI3LCJleHAiOjE3ODU1Nzc3Mjd9.72FNDtdOV09Bo49Ju618dWD6pxZXLBbeJiU0DL6xa9g\"\n  }\n}",
       "response_headers": {
   "x-frame-options": "SAMEORIGIN",
   "x-xss-protection": "0",
@@ -44,13 +44,13 @@
   "referrer-policy": "strict-origin-when-cross-origin",
   "content-type": "application/json; charset=utf-8",
   "vary": "Accept, Origin",
-  "authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIyNGM4ZGM2OS02MDM1LTQ5NDgtYjZkZS0yZjZjMjQyNDUzYWEiLCJzdWIiOiI2Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzc4MDY5MzQ4LCJleHAiOjE3NzgxNTU3NDh9.lqpaBXclAG-rXcKOR7udW_z93CTF3ypEdd6NgCIJjQo",
-  "etag": "W/\"200a19d1e320108abeb04f7ef1e405bf\"",
+  "authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJqdGkiOiIwMzBhZGE3Zi1iMWExLTQyY2YtYWMyMS1hOWM3Njk3YzQ2OTUiLCJzdWIiOiI2Iiwic2NwIjoidXNlciIsImF1ZCI6bnVsbCwiaWF0IjoxNzg1NDkxMzI3LCJleHAiOjE3ODU1Nzc3Mjd9.72FNDtdOV09Bo49Ju618dWD6pxZXLBbeJiU0DL6xa9g",
+  "etag": "W/\"b79c650e39cf1b3a3eef458375fea568\"",
   "cache-control": "max-age=0, private, must-revalidate",
-  "set-cookie": "_maintenance_tasks_session=GDFdKHBSwvVnTe7XhZ41UHRD9GpV4hv%2FtutTO5BVK5Zhx1k1oq43ckAZv1QHtxAUq1drKyY8lDZzoVuPJaUQpIh5pIb7mk9LLsCmY72jU9k6e1BkIlQA0iVESG5OPQZDxTUrc80PYm40%2F1%2Fzy4BAbAEN3jI22j1bGI77ZuCqmmSW7ChDhKvGModcL1Cqa5Rn%2BKMfjIgN8sWnAcHvg6Wr%2F0%2B0qKldVNL2caV7OXYU8k%2BqdVw5%2BVyp9toqizxCg7jjlMlyF%2Fhjq%2BWLv5Gaa8HViNwK4fU%2B8RFSGQQNLkk0w0eW3FwRgcPObkBbFsZe8SGpjmK3KGW8fV8JSIXuW1P9VfBHY9FU9qqrC6vyrMiGsGm0CNLE6QZmVImE1pLRqiwHeF1GWZTmGMGXFmmnl0x5gEVm%2FibdNV66oQlwksuj%2FxvexEQQ--qez72PMgD1QJbBDs--GXemKDWaHG4Uj6MddDAGmg%3D%3D; path=/; expires=Wed, 06 May 2026 13:09:08 GMT; httponly; samesite=lax",
-  "x-request-id": "70e5030b-a0d6-4339-922b-b4db73b19829",
-  "x-runtime": "0.007534",
-  "content-length": "388"
+  "set-cookie": "_maintenance_tasks_session=VO3STx7uzMqcvhyRGAQQi5%2B8JiSSA0nUWUXwTPUzOk41JJHidi8TfozhFuquua%2BwxTR7moXzPAgqNF%2FtDcqX1fXwobbIYTu1RH2yOlQkhnn0M8WIKo%2B4D%2Fx%2FfsfjX%2BIzkKrXR9NkMD%2BsrwAScejaJhkDKW0crIgA22z1fN3EW6P6RbL6OcLAvxjsl5AuI3VOIEJfz31jwnCrXxOIQKejxQ4omSZoKBPsjqjKmYXAbxdXcAP8CNTr%2BzAyLRp0UuSBIsPQGt2Pwb50l%2BBptK%2BzL9jfT1O7WB%2F4GRSKpNEmettcvQgNm4GugindyWzg56%2BgH5oGnkulNoJhILsYaOPjLNoJGtPihfbrqLhe0U91ZAR13kv8CjG%2BUZf%2BxL09F7sLuBMnkZaMmhFUAjGuhEZqtCZrY32OzMg8wK5DqGTDDfePDHWD--pC64gWM5vHYV7hmx--O9ABWt2UODfC9uJ3v4wFSg%3D%3D; path=/; expires=Fri, 31 Jul 2026 10:48:47 GMT; httponly; samesite=lax",
+  "x-request-id": "bbca6445-e30b-49a4-9a02-48c9b10a2fb3",
+  "x-runtime": "0.008602",
+  "content-length": "380"
 },
       "response_content_type": "application/json; charset=utf-8",
       "curl": null
