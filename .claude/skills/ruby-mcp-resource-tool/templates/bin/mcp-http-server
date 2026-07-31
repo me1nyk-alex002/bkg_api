@@ -1,0 +1,128 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+#
+# TEMPLATE — copy to bin/mcp-http-server and `chmod +x bin/mcp-http-server`.
+# Replace APP_NAME with your MCP server name. Generic OAuth auth logic below
+# needs no changes.
+#
+ENV['PIDFILE'] ||= 'tmp/pids/mcp.pid'
+# Increase database pool for concurrent requests
+ENV['RAILS_MAX_THREADS'] ||= '10'
+
+require_relative '../config/environment'
+require 'rack/cors'
+require 'rackup'
+
+# MCP HTTP Server. Runs on port 9393 by default, configurable via MCP_HTTP_PORT.
+Dir.glob(Rails.root.join('app/mcp/**/*.rb')).sort.each { |file| require file }
+
+# Use centralized MCP configuration
+Mcp.configure
+MCP_CONFIG = {
+  enabled: Mcp.configuration.enabled,
+  http_port: Mcp.configuration.http_port,
+  http_host: Mcp.configuration.http_host,
+  allowed_origins: Mcp.configuration.allowed_origins,
+  session_timeout: Mcp.configuration.session_timeout,
+  rate_limit_enabled: Mcp.configuration.rate_limit_enabled
+}.freeze
+
+module McpHttpServer
+  class Application
+    def initialize
+      Rails.logger.info '[MCP HTTP] Application initialized with standard HTTP transport'
+    end
+
+    def call(env)
+      request = Rack::Request.new(env)
+      # Extract the bearer token and resolve the authentication result
+      token = request.env['HTTP_AUTHORIZATION']&.sub(/^Bearer /, '')
+      auth_status = authenticate(token)
+
+      # Create MCP server and transport for this request
+      mcp_server = Mcp::Server.new
+      transport = Mcp::Transports::StandardHttpTransport.new(mcp_server)
+      # Handle the request; the transport enforces the auth status for MCP calls
+      transport.handle_request(request, auth_status)
+    end
+
+    private
+
+    # Returns :ok (context set), :forbidden (valid token, wrong resource/scope)
+    # or :unauthorized (missing/invalid token).
+    def authenticate(token)
+      return :unauthorized if token.blank?
+
+      result = Oauth::Operations::ValidateAccessToken.call(token: token, resource: Mcp.configuration.canonical_uri)
+
+      return assign_context(result.data[:user]) if result.success?
+      return :forbidden if result.forbidden?
+
+      authenticate_legacy(token)
+    end
+
+    # Optional: accept a legacy static token during migration. Remove this method
+    # (and its call above) if your app has no pre-existing token column.
+    def authenticate_legacy(token)
+      return :unauthorized unless Mcp.configuration.allow_legacy_token
+
+      user = User.find_by(api_token: token)
+      return :unauthorized unless user
+
+      Rails.logger.warn '[MCP HTTP] Authenticated via deprecated api_token'
+      assign_context(user)
+    end
+
+    def assign_context(user)
+      Mcp.current_user = user
+      Mcp.current_organization = user.organization
+      Rails.logger.info "[MCP HTTP] Request authenticated as #{user.email} for org #{user.organization.name}"
+      :ok
+    end
+  end
+end
+
+# Build Rack application with middleware
+app = Rack::Builder.new do
+  # Connection management - MUST be first to wrap everything
+  use Mcp::Middleware::ConnectionManagement
+
+  # CORS support for web clients
+  use Rack::Cors do
+    allow do
+      origins(*MCP_CONFIG[:allowed_origins])
+      resource '*',
+               headers: :any,
+               methods: [:get, :post, :delete, :options],
+               expose: ['Mcp-Session-Id']
+    end
+  end
+
+  use Rack::CommonLogger, Rails.logger
+  use Rack::ShowExceptions if Rails.env.development?
+  use Rack::Attack if MCP_CONFIG[:rate_limit_enabled] && defined?(Rack::Attack)
+
+  run McpHttpServer::Application.new
+end
+
+puts <<~INFO
+  ═══════════════════════════════════════════════════════════
+  🚀 APP_NAME MCP HTTP Server
+  ═══════════════════════════════════════════════════════════
+  Environment:  #{Rails.env}
+  Host:         #{MCP_CONFIG[:http_host]}
+  Port:         #{MCP_CONFIG[:http_port]}
+  CORS Origins: #{MCP_CONFIG[:allowed_origins].join(', ')}
+  ═══════════════════════════════════════════════════════════
+  🔐 Authentication (OAuth 2.1):
+    Discovery:  GET /.well-known/oauth-protected-resource
+    Then send:  Authorization: Bearer <oauth_access_token>
+  ═══════════════════════════════════════════════════════════
+  Press Ctrl+C to stop the server
+INFO
+
+Rack::Handler.get('puma').run(
+  app,
+  Port: MCP_CONFIG[:http_port],
+  Host: MCP_CONFIG[:http_host],
+)

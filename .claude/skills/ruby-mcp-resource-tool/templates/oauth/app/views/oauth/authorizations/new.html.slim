@@ -1,0 +1,21 @@
+.card
+  .card-body
+    .text-center.mb-4
+      h4.card-title Authorize access
+      p.text-secondary.mb-0
+        strong= @oauth_client.name.presence || 'An application'
+        ' wants to connect to the MCP server as
+        strong= current_user.email
+
+    .alert.alert-soft-primary role="alert"
+      | Granting access lets this application read data on your behalf through the MCP server.
+      br
+      small.text-secondary Scope: #{@authorization_params[:scope].presence || 'mcp'}
+
+    = form_with url: oauth_authorize_path, method: :post do |form|
+      - @authorization_params.to_h.each do |key, value|
+        = hidden_field_tag key, value
+
+      .d-flex.gap-2.mt-4
+        = form.submit 'Authorize', class: 'btn btn-primary flex-fill'
+        = link_to 'Deny', root_path, class: 'btn btn-outline-secondary flex-fill'
