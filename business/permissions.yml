@@ -13,3 +13,4 @@ customer:
     read: true
     create: true
     cancel: true
+    refund: false

@@ -12,4 +12,8 @@ class OrderPolicy < ApplicationPolicy
   def cancel?
     user.can?(resource_name, :cancel) { scoped_record? }
   end
+
+  def refund?
+    user.can?(resource_name, :refund) { scoped_record? }
+  end
 end

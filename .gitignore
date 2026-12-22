@@ -36,3 +36,4 @@
 /config/credentials/*.key
 
 coverage/*
+.byebug_history

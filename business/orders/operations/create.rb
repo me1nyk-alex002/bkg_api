@@ -5,10 +5,17 @@ class Orders::Operations::Create < BaseOperation
 
   def call
     build_record
-    mutate_record_call!
+    mutate_record_call! do
+      recalculate_record
+      success(record:)
+    end
   end
 
   private
+
+  def recalculate_record
+    Orders::Actions::Recalculate.call(record:)
+  end
 
   def build_record
     @record = Order.new(user: user)

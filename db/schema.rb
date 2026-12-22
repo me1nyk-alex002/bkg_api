@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2026_07_20_104908) do
+ActiveRecord::Schema[8.0].define(version: 2026_12_13_120000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -40,6 +40,45 @@ ActiveRecord::Schema[8.0].define(version: 2026_07_20_104908) do
     t.bigint "blob_id", null: false
     t.string "variation_digest", null: false
     t.index ["blob_id", "variation_digest"], name: "index_active_storage_variant_records_uniqueness", unique: true
+  end
+
+  create_table "audits", force: :cascade do |t|
+    t.integer "auditable_id"
+    t.string "auditable_type"
+    t.integer "associated_id"
+    t.string "associated_type"
+    t.integer "user_id"
+    t.string "user_type"
+    t.string "username"
+    t.string "action"
+    t.text "audited_changes"
+    t.integer "version", default: 0
+    t.string "comment"
+    t.string "remote_address"
+    t.string "request_uuid"
+    t.datetime "created_at"
+    t.index ["associated_type", "associated_id"], name: "associated_index"
+    t.index ["auditable_type", "auditable_id", "version"], name: "auditable_index"
+    t.index ["created_at"], name: "index_audits_on_created_at"
+    t.index ["request_uuid"], name: "index_audits_on_request_uuid"
+    t.index ["user_id", "user_type"], name: "user_index"
+  end
+
+  create_table "financial_transactions", force: :cascade do |t|
+    t.bigint "order_id", null: false
+    t.bigint "financial_transaction_id"
+    t.integer "status", default: 0, null: false
+    t.integer "kind", null: false
+    t.string "payment_provider_id"
+    t.integer "payment_provider", null: false
+    t.decimal "amount", precision: 10, scale: 2, null: false
+    t.string "currency_code", null: false
+    t.jsonb "payload", default: {}, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["financial_transaction_id"], name: "index_financial_transactions_on_financial_transaction_id"
+    t.index ["order_id"], name: "index_financial_transactions_on_order_id"
+    t.index ["payment_provider_id"], name: "index_financial_transactions_on_payment_provider_id", unique: true
   end
 
   create_table "maintenance_tasks_runs", force: :cascade do |t|
@@ -278,6 +317,8 @@ ActiveRecord::Schema[8.0].define(version: 2026_07_20_104908) do
     t.jsonb "metadata", default: {}, null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.decimal "amount_refunded", precision: 10, scale: 2, default: "0.0", null: false
+    t.jsonb "details", default: {}, null: false
     t.index ["user_id"], name: "index_orders_on_user_id"
   end
 
@@ -336,6 +377,8 @@ ActiveRecord::Schema[8.0].define(version: 2026_07_20_104908) do
 
   add_foreign_key "active_storage_attachments", "active_storage_blobs", column: "blob_id"
   add_foreign_key "active_storage_variant_records", "active_storage_blobs", column: "blob_id"
+  add_foreign_key "financial_transactions", "financial_transactions"
+  add_foreign_key "financial_transactions", "orders"
   add_foreign_key "motor_alert_locks", "motor_alerts", column: "alert_id"
   add_foreign_key "motor_alerts", "motor_queries", column: "query_id"
   add_foreign_key "motor_note_tag_tags", "motor_note_tags", column: "tag_id"

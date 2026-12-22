@@ -14,7 +14,7 @@ RSpec.describe Orders::Operations::Create do
     it 'returns success' do
       expect(res).to be_success
 
-      expect(res.data[:record]).to have_attributes(user:, status: 'pending')
+      expect(res.data[:record]).to have_attributes(user:, status: 'pending', amount_due: product.price * 2, amount_paid: 0)
       expect(res.data[:record].order_items.first).to have_attributes(product_id: product.id, quantity: 2)
     end
   end
