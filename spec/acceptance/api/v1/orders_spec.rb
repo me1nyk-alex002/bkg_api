@@ -123,5 +123,42 @@ resource 'v1 Orders' do
     end
   end
 
+  post 'api/v1/orders/:id/refund' do
+    let!(:order) { create(:order, :paid, user:) }
+    let!(:headers) { auth_headers(create(:user, :admin)) }
+    let(:params) { { order: { refund_reason: Orders::Forms::Refund::REASONS.sample } } }
+
+    before do
+      allow_any_instance_of(Stripe::Client).to receive(:create_refund)
+        .and_return(Stripe::Refund.construct_from(id: "re_#{SecureRandom.hex(12)}", object: 'refund', status: 'pending'))
+    end
+
+    it 'POST order refund' do
+      do_request(id: order.id)
+
+      expect(response_status).to eq 200
+    end
+
+    context 'when user is a customer', document: false do
+      let!(:headers) { auth_headers(user) }
+
+      it 'POST order refund[forbidden]' do
+        do_request(id: order.id)
+
+        expect(response_status).to eq 403
+      end
+    end
+
+    context 'when order is not paid', document: false do
+      let!(:order) { create(:order, user:) }
+
+      it 'POST order refund[not refundable]' do
+        do_request(id: order.id)
+
+        expect(response_status).to eq 400
+      end
+    end
+  end
+
   let(:raw_post) { params.to_json }
 end

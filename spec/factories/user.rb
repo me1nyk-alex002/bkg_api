@@ -6,6 +6,10 @@ FactoryBot.define do
     password { 'password' }
     role { 'customer' }
 
+    trait :admin do
+      role { 'admin' }
+    end
+
     trait :with_accepted_invitation do
       invitation_accepted_at { Time.current }
     end

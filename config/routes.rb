@@ -22,6 +22,10 @@ Rails.application.routes.draw do
                               invitations: 'api/devise/invitations' }
   end
 
+  namespace :webhooks, defaults: { format: :json } do
+    resources :stripe, only: %i[create]
+  end
+
   namespace :api, defaults: { format: :json } do
     namespace :v1 do
       resources :users, only: %i[] do
@@ -53,6 +57,7 @@ Rails.application.routes.draw do
       resources :orders, only: %i[index show create] do
         member do
           patch :cancel
+          post :refund
         end
       end
     end

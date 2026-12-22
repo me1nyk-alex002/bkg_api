@@ -22,4 +22,8 @@ class Api::V1::OrdersController < Api::V1::BaseController
   def cancel
     operation_response(Orders::Operations::Cancel.call(record: record, record_params: record_params))
   end
+
+  def refund
+    operation_response(Orders::Operations::Refund.call(record: record, record_params: record_params))
+  end
 end

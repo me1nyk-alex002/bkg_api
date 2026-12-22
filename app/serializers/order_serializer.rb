@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 class OrderSerializer < ApplicationSerializer
-  DEFAULT_FIELDS = %i[uuid status currency amount_due amount_paid paid_at metadata created_at updated_at].freeze
+  DEFAULT_FIELDS = %i[uuid status currency amount_due amount_paid amount_refunded paid_at metadata created_at updated_at].freeze
 
   fields(*DEFAULT_FIELDS)
 
